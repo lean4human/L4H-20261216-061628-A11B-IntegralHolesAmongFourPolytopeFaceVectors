@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Seven vertices give at most twenty one edges in a simple graph.",
+      "clause": "image",
+      "conclusion": "Lecture four in math/0411400v2 gives the midpoint of cyclic examples on five and nine vertices.",
+      "definitions": "The image requires one common hull for all four coordinates.",
+      "dependencies": "The midpoint of the two cyclic vectors is a real convex combination.",
+      "hypotheses": "The generating vectors come from full dimensional real four dimensional hulls.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "One integer tuple must lie inside the hull but outside the actual image.",
+      "scope_and_credit": "The explicit witness appears on page 47 of math/0411400v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven vertices give at most twenty one edges in a simple graph.",
+      "clause": "lattice",
+      "conclusion": "Lecture four in math/0411400v2 gives the midpoint of cyclic examples on five and nine vertices.",
+      "definitions": "Integer coordinates are embedded componentwise in real space.",
+      "dependencies": "The midpoint of the two cyclic vectors is a real convex combination.",
+      "hypotheses": "The generating vectors come from full dimensional real four dimensional hulls.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "One integer tuple must lie inside the hull but outside the actual image.",
+      "scope_and_credit": "The explicit witness appears on page 47 of math/0411400v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven vertices give at most twenty one edges in a simple graph.",
+      "clause": "hull",
+      "conclusion": "Lecture four in math/0411400v2 gives the midpoint of cyclic examples on five and nine vertices.",
+      "definitions": "The real convex hull allows the midpoint of two realizable vectors.",
+      "dependencies": "The midpoint of the two cyclic vectors is a real convex combination.",
+      "hypotheses": "The generating vectors come from full dimensional real four dimensional hulls.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "One integer tuple must lie inside the hull but outside the actual image.",
+      "scope_and_credit": "The explicit witness appears on page 47 of math/0411400v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven vertices give at most twenty one edges in a simple graph.",
+      "clause": "omission",
+      "conclusion": "Lecture four in math/0411400v2 gives the midpoint of cyclic examples on five and nine vertices.",
+      "definitions": "Nonmembership excludes every realization of the same vector.",
+      "dependencies": "The midpoint of the two cyclic vectors is a real convex combination.",
+      "hypotheses": "The generating vectors come from full dimensional real four dimensional hulls.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "One integer tuple must lie inside the hull but outside the actual image.",
+      "scope_and_credit": "The explicit witness appears on page 47 of math/0411400v2.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7df79ed8d5d6e42dad1276d0128ac68d5728b49fefd956e10f28259fb89ea183",
+  "repository": "lean4human/L4H-20261216-061628-A11B-IntegralHolesAmongFourPolytopeFaceVectors",
+  "reviewer_operation": "site-review-Jj5JUkQJfI8t8YeMJOXe-iENeA7kxnwLM2lGPrIxz1g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lecture four in math/0411400v2 gives the midpoint of cyclic examples on five and nine vertices. Its coordinates are seven, twenty three, thirty two and sixteen. Seven vertices support at most twenty one edges, excluding this integral midpoint.",
+  "source_digest": "2dce97fecf0f78e586a330a6f048e0923a72451425f4d3792f83aa6133cb8d8d",
+  "target_id": "proposition"
+}
