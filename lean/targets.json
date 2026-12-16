@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-061628-A11B-IntegralHolesAmongFourPolytopeFaceVectors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "751cd423938f6e814dd7236ace8f33371625c85f0636d18089a67a78d49408ab",
+      "source": {
+        "revision": "a516de925540ac0e2cf39b48ca050c9cca9abada",
+        "path": "README.md",
+        "sha256": "2dce97fecf0f78e586a330a6f048e0923a72451425f4d3792f83aa6133cb8d8d",
+        "authors": [
+          "Günter M. Ziegler"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, holes in dimension four",
+        "prior_credit": "The Garden reports the existence of holes. Günter M. Ziegler gives an explicit midpoint witness in Lecture 4 of Convex Polytopes, Extremal Constructions and f-Vector Shapes."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $F$ be the set of face vectors of all convex four-polytopes in real four-space. There exists an integral point in the convex hull of $F$ that does not belong to $F$.",
+          "title": "An integral hole among face vectors of convex four-polytopes",
+          "value": "Even the convex hull together with integrality cannot characterize the four-dimensional face vectors."
+        },
+        "zh": {
+          "statement": "设 $F$ 是实四维空间中所有凸四维多胞体的面数向量组成的集合。存在一个整数点，属于 $F$ 的凸包却不属于 $F$。",
+          "title": "凸四维多胞体面数向量中的整数空洞",
+          "value": "即使同时要求属于凸包且坐标为整数，仍不足以刻画四维面数向量。"
+        }
+      }
+    }
+  }
 }
