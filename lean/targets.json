@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "751cd423938f6e814dd7236ace8f33371625c85f0636d18089a67a78d49408ab",
-      "source": {
-        "revision": "a516de925540ac0e2cf39b48ca050c9cca9abada",
-        "path": "README.md",
-        "sha256": "2dce97fecf0f78e586a330a6f048e0923a72451425f4d3792f83aa6133cb8d8d",
-        "authors": [
-          "Günter M. Ziegler"
-        ],
-        "locator": "Open Problem Garden, node 316, Discussion, holes in dimension four",
-        "prior_credit": "The Garden reports the existence of holes. Günter M. Ziegler gives an explicit midpoint witness in Lecture 4 of Convex Polytopes, Extremal Constructions and f-Vector Shapes."
-      },
       "reading": {
         "en": {
           "statement": "Let $F$ be the set of face vectors of all convex four-polytopes in real four-space. There exists an integral point in the convex hull of $F$ that does not belong to $F$.",
@@ -35,7 +23,43 @@
           "title": "凸四维多胞体面数向量中的整数空洞",
           "value": "即使同时要求属于凸包且坐标为整数，仍不足以刻画四维面数向量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The convex hull is taken without closure.",
+        "correspondence": {
+          "conclusion": "One integral point belongs to the convex hull and fails membership in the face vector set.",
+          "correspondence": "The existential integer vector is embedded componentwise before both membership tests.",
+          "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. Each coordinate equals the real cast of the face count in that dimension.",
+          "hypotheses": "Every generator set must span four dimensions.",
+          "reviewer": "site-review-Jj5JUkQJfI8t8YeMJOXe-iENeA7kxnwLM2lGPrIxz1g",
+          "scope": "No requirement that the point be interior is added.",
+          "source_statement": "Let $F$ be the set of face vectors of all convex four-polytopes in real four-space. There exists an integral point in the convex hull of $F$ that does not belong to $F$."
+        },
+        "dependencies": "Real convex hull and the standard embedding of integers.",
+        "domains": "All convex four-polytopes and the integer lattice in real four-space.",
+        "evidence": {
+          "audit_sha256": "2dbf6ec01943e51f017dd4089bca7fe800bf29c1fef630a209019c2f518aca44",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7df79ed8d5d6e42dad1276d0128ac68d5728b49fefd956e10f28259fb89ea183"
+        },
+        "nonvacuity": "Ziegler gives the midpoint (7,23,32,16) of (5,10,10,5) and (9,36,54,27).",
+        "preparer": "site-publication-a516de925540ac0e2cf39b48ca050c9cca9abada",
+        "reviewer": "site-review-Jj5JUkQJfI8t8YeMJOXe-iENeA7kxnwLM2lGPrIxz1g",
+        "source_sha256": "2dce97fecf0f78e586a330a6f048e0923a72451425f4d3792f83aa6133cb8d8d",
+        "target_digest": "751cd423938f6e814dd7236ace8f33371625c85f0636d18089a67a78d49408ab"
+      },
+      "source": {
+        "authors": [
+          "Günter M. Ziegler"
+        ],
+        "locator": "Open Problem Garden, node 316, Discussion, holes in dimension four",
+        "path": "README.md",
+        "prior_credit": "The Garden reports the existence of holes. Günter M. Ziegler gives an explicit midpoint witness in Lecture 4 of Convex Polytopes, Extremal Constructions and f-Vector Shapes.",
+        "revision": "a516de925540ac0e2cf39b48ca050c9cca9abada",
+        "sha256": "2dce97fecf0f78e586a330a6f048e0923a72451425f4d3792f83aa6133cb8d8d"
+      },
+      "state": "ready",
+      "target_digest": "751cd423938f6e814dd7236ace8f33371625c85f0636d18089a67a78d49408ab"
     }
   }
 }
